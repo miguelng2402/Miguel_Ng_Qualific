@@ -1,0 +1,30 @@
+body{
+    text-align: center;
+    align-items: center;
+    font-family: arial;
+    background-color: white;
+}
+
+#Relatorio{
+    background: rgb(157, 54, 49);
+    margin: 3px;
+}
+
+
+#Erro{
+    text-align: center;
+    align-items: center;
+    font-family: arial;
+    padding: 1;
+    margin: 100px;
+    background: rgb(157, 54, 49);
+}
+
+
+#Botão{
+    font-family: arial;
+    cursor: pointer;
+    padding: 1cap;
+    margin: 1px;
+    background: rgb(157, 54, 49);
+}
